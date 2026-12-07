@@ -1,3 +1,3 @@
-Arsitektur Broker,Throughput pwave_topic (tr/s),E2E P-Wave Mean (ms),E2E P-Wave P95 (ms),Kafka Delay P95 (ms),Queue Wait P95 (ms),Inferensi P95 (ms),Laju Deteksi (det/s),Inflight Mean,CPU Mean (%),RAM Mean (MB),Consumer Lag Mean,Run Valid,Status
-Kafka Native,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,0/1,INVALID
-Kafka + NGINX,57.0,79074.43,113843.06,100600.7,82.5,57116.99,19.11,747.27,777.23,8905.43,14324.4,1/1,VALID
+Arsitektur Broker,Throughput pwave_topic (tr/s),E2E P-Wave Mean (ms),E2E P-Wave P95 (ms),E2E P-Wave Std (ms),Kafka Delay P95 (ms),Queue Wait P95 (ms),Inferensi P95 (ms),Laju Deteksi (det/s),Laju Deteksi Std,Inflight Mean,CPU Mean (%),CPU Std (%),RAM Mean (MB),RAM Std (MB),Consumer Lag Mean,Run Valid,Status
+Kafka Native,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,0/1,INVALID
+Kafka + NGINX,59.6,90355.79,158964.86,34057.63,88479.23,86.24,59086.3,18.38,0.21,973.5,754.74,54.9,8829.16,628.88,15968.6,1/1,VALID

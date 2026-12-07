@@ -1,6 +1,6 @@
-Replika Archiver,CPU Mean (%),CPU Max (%),RAM Mean (MB),Records Saved (rec/s),Write Latency InfluxDB P95 (ms),Write Latency MongoDB P95 (ms),Run Valid,Status
-1 Container,98.38,119.44,92.84,207.31,49.26,46.53,1/1,VALID
-2 Container,165.21,204.67,171.67,339.12,48.95,49.57,1/1,VALID
-3 Container,123.18,160.88,214.92,187.05,47.4,N/A,1/1,VALID
-4 Container,203.59,299.95,288.38,371.93,48.84,48.57,1/1,VALID
-5 Container,206.77,268.23,340.74,376.22,48.51,47.8,1/1,VALID
+Replika Archiver,CPU Mean (%),CPU Std (%),CPU Max (%),RAM Mean (MB),RAM Std (MB),Records Saved (rec/s),Records Saved Std,Write Latency InfluxDB P95 (ms),Write Latency MongoDB P95 (ms),Run Valid,Status
+1 Container,100.38,7.07,122.23,98.55,2.37,202.06,4.43,49.09,47.18,1/1,VALID
+2 Container,167.23,12.12,206.12,176.89,15.68,324.08,3.53,49.28,48.63,1/1,VALID
+3 Container,200.15,23.05,248.89,259.34,16.04,356.13,2.28,48.99,49.46,1/1,VALID
+4 Container,198.39,18.73,239.77,315.74,24.96,356.08,2.42,48.86,78.43,1/1,VALID
+5 Container,125.4,18.17,164.58,356.22,0.82,176.32,0.97,47.22,N/A,1/1,VALID

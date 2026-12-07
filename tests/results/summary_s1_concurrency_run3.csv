@@ -1,5 +1,5 @@
-Arsitektur,Throughput trace_topic (Trace/s),Throughput pwave_topic (Trace/s),Received (Trace/s),Dropped Stale (Trace/s),DP CPU Mean (%),DP RAM Mean (MB),PW CPU Mean (%),PW RAM Mean (MB),Run Valid,Status
-SEQUENTIAL,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,0/1,INVALID
-MULTITHREAD,159.46,52.6,167.59,8.15,65.04,87.0,657.96,7878.38,1/1,VALID
-MULTIPROCESS,162.04,53.5,170.7,8.65,48.1,386.46,705.84,9377.32,1/1,VALID
-HIBRIDA,76.64,25.79,87.24,10.63,27.5,263.1,434.8,5037.12,1/1,VALID
+Arsitektur,Throughput trace_topic (Trace/s),Throughput trace_topic Std,Throughput pwave_topic (Trace/s),Received (Trace/s),Dropped Stale (Trace/s),DP CPU Mean (%),DP CPU Std (%),DP RAM Mean (MB),DP RAM Std (MB),PW CPU Mean (%),PW RAM Mean (MB),Run Valid,Status
+SEQUENTIAL,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,0/1,INVALID
+MULTITHREAD,168.95,1.29,56.64,172.46,3.51,60.53,10.29,87.93,0.61,679.3,8331.11,1/1,VALID
+MULTIPROCESS,170.42,1.24,57.04,170.62,0.2,49.66,4.65,382.06,15.81,729.55,8464.1,1/1,VALID
+HIBRIDA,94.03,1.36,31.91,102.55,8.36,32.62,6.09,261.97,6.86,733.43,7685.32,1/1,VALID

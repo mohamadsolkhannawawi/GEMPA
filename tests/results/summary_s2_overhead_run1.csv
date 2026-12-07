@@ -1,3 +1,3 @@
-Kondisi,PW CPU Mean (%),PW CPU Std (%),PW CPU P95 (%),PW RAM Mean (MB),PW RAM Max (MB),Overhead CPU vs Baseline,Run Valid,Status
-Tanpa Metrics (Baseline),549.97,220.93,963.71,8580.17,12287.75,— (baseline),1/1,VALID
-Dengan Metrics (Prometheus),510.51,177.28,754.51,7640.4,12287.68,-39.46% (-7.2%),1/1,VALID
+Kondisi,PW CPU Mean (%),PW CPU Std (%),PW CPU P95 (%),PW RAM Mean (MB),PW RAM Std (MB),PW RAM Max (MB),Overhead CPU vs Baseline,Run Valid,Status
+Tanpa Metrics (Baseline),532.59,191.14,782.88,8053.01,2490.89,12277.96,— (baseline),1/1,VALID
+Dengan Metrics (Prometheus),581.41,224.8,901.23,8329.37,3600.05,12247.75,+48.82% (+9.2%),1/1,VALID

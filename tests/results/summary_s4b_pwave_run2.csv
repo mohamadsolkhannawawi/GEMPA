@@ -1,9 +1,9 @@
-Arsitektur,Replika ML,Throughput pwave_topic (Trace/s),Laju Deteksi (det/s),Latensi Inferensi P95 (ms),E2E P95 (ms),CPU Mean (%),RAM Mean (MB),Run Valid,Status
-Native Kafka,2 Container,61.1,0.57,117500.0,118125.0,454.0,5878.78,1/1,VALID
-Native Kafka,3 Container,61.36,0.68,88500.0,88500.0,498.76,7830.16,1/1,VALID
-Native Kafka,4 Container,62.07,0.58,92415.52,102225.0,627.7,10115.74,1/1,VALID
-Native Kafka,5 Container,56.84,1.18,117912.5,118250.0,571.92,10643.43,1/1,VALID
-Load Balancer,2 Container,62.31,9.4,173514.64,176810.74,388.41,4638.51,1/1,VALID
-Load Balancer,3 Container,59.99,13.07,88488.19,175255.03,574.99,7137.15,1/1,VALID
-Load Balancer,4 Container,62.06,16.37,42098.84,136963.36,630.21,8308.31,1/1,VALID
-Load Balancer,5 Container,61.13,19.97,20792.09,113650.57,754.82,9801.5,1/1,VALID
+Arsitektur,Replika ML,Throughput pwave_topic (Trace/s),Laju Deteksi (det/s),Laju Deteksi Std,Latensi Inferensi P95 (ms),E2E P95 (ms),CPU Mean (%),CPU Std (%),RAM Mean (MB),RAM Std (MB),Run Valid,Status
+Native Kafka,2 Container,60.57,0.79,1.58,78396.49,78394.42,411.45,205.07,5727.37,2501.51,1/1,VALID
+Native Kafka,3 Container,60.3,1.46,1.75,116133.53,118380.68,489.04,159.83,7909.91,3417.05,1/1,VALID
+Native Kafka,4 Container,58.55,2.12,1.84,111536.92,116552.8,612.54,145.02,11689.17,3745.36,1/1,VALID
+Native Kafka,5 Container,54.27,3.78,3.48,113952.08,117536.25,678.59,170.39,14156.19,4430.83,1/1,VALID
+Load Balancer,2 Container,59.4,9.82,0.35,173974.67,176938.08,407.67,66.85,4782.13,475.64,1/1,VALID
+Load Balancer,3 Container,59.01,14.48,0.8,112225.25,170004.78,617.81,105.24,6996.84,222.59,1/1,VALID
+Load Balancer,4 Container,58.39,16.05,0.43,43186.91,173250.73,650.87,91.98,7782.67,429.71,1/1,VALID
+Load Balancer,5 Container,59.53,19.37,0.82,25155.39,124700.48,651.59,90.87,9458.33,460.1,1/1,VALID

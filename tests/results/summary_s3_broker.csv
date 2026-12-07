@@ -1,3 +1,3 @@
 Arsitektur Broker,Throughput pwave_topic (tr/s),E2E P-Wave Mean (ms),E2E P-Wave P95 (ms),E2E P-Wave Std (ms),Kafka Delay P95 (ms),Queue Wait P95 (ms),Inferensi P95 (ms),Laju Deteksi (det/s),Laju Deteksi Std,Inflight Mean,CPU Mean (%),CPU Std (%),RAM Mean (MB),RAM Std (MB),Consumer Lag Mean,Run Valid,Status
 Kafka Native,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,0/3,INVALID
-Kafka + NGINX,59.6,88763.35,145576.17,29799.1,88988.22,85.8,78335.54,18.95,0.5,1109.63,731.92,51.48,8609.03,563.99,15981.08,3/3,VALID
+Kafka + NGINX,59.6,88763.35,145576.17,29966.04,88988.22,85.8,78335.54,18.95,0.5,1109.63,731.92,51.77,8609.03,567.15,15981.08,3/3,VALID
