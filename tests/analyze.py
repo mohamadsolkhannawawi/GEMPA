@@ -187,11 +187,12 @@ def calc_stats(values: list) -> dict:
         return {"mean": "N/A", "p95_of_window_p95": "N/A", "max": "N/A", "std": "N/A"}
 
     arr = np.array(valid, dtype=float)
+    std_val = round(float(np.std(arr, ddof=1)), 2) if len(arr) > 1 else 0.0
     return {
         "mean": round(float(np.mean(arr)), 2),
         "p95_of_window_p95": round(float(np.percentile(arr, 95)), 2),
         "max": round(float(np.max(arr)), 2),
-        "std": round(float(np.std(arr)), 2),
+        "std": std_val,
     }
 
 
@@ -205,11 +206,12 @@ def calc_latency_stats(values: list) -> dict:
         return {"mean": "N/A", "p95_of_window_p95": "N/A", "max": "N/A", "std": "N/A"}
 
     arr = np.array(valid, dtype=float)
+    std_val = round(float(np.std(arr, ddof=1)), 2) if len(arr) > 1 else 0.0
     return {
         "mean": round(float(np.mean(arr)), 2),
         "p95_of_window_p95": round(float(np.percentile(arr, 95)), 2),
         "max": round(float(np.max(arr)), 2),
-        "std": round(float(np.std(arr)), 2),
+        "std": std_val,
     }
 
 
